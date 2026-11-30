@@ -26,7 +26,7 @@ the settings you save in the file are your defaults and will show up whenever yo
 > [!WARNING]
 > this has only been tested on the latest version of FL Studio (v26.1.7). older versions with older MIDI Scripting may not be compatible.
 
-### [MacOS](./Assets/Install_MacOS.md) • [Windows](./Assets/Install_Windows.md) • [Updating]()
+### [MacOS](./Assets/Install_MacOS.md) • [Windows](./Assets/Install_Windows.md) • [Updating](./Assets/Updating.md)
 
 # configuring
 To change the default settings cute loads with, just open the file "device_Cute.py" and change whatever settings you want the script to load with.

@@ -48,4 +48,4 @@ cute has a few commands you can run to change things on the fly by opening the S
 
 <br/>
 
-[←  back to main page (｡◕‿‿◕｡)](../README.md)
+[←  back to main page (｡◕ . ◕｡)](../README.md)
