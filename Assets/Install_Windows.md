@@ -11,7 +11,7 @@ first you have to create an virtual MIDI device to give the script a place to ru
 *note: loopMIDI will have to run in the background for cute to function but that shouldn't be an issue as the app is small and barely uses any resources*
 
 after enabling the MIDI Device, you have to download and assign the script a spot in FL Studio
-1. download [the latest release]() and drag it into your Fl Studio MIDI Scripts folder
+1. download [the latest release](https://github.com/scotdotwtf/fl-cute/archive/refs/tags/latest.zip) and drag it into your Fl Studio MIDI Scripts folder
 - `Documents/Image-Line/FL Studio/Settings/Hardware/`
 2. open FL Studio, click on Options in the menu panel, and go to "MIDI settings"
 3. in the "MIDI options" window, click on the midi device you just made in the input section (lower half)
