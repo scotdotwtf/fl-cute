@@ -1,5 +1,5 @@
 # updating
-1. download the latest `cute_heart.py` file (in the Cute folder)
+1. [download](https://github.com/scotdotwtf/fl-cute/releases/download/latest/Cute.zip) the latest `cute_heart.py` file (in the Cute folder)
 2. drag it into your Cute folder and replace the file if prompted
 - `Documents/Image-Line/FL Studio/Settings/Hardware/Cute/`
 

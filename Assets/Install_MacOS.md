@@ -9,7 +9,7 @@ first you have to enable a virtual MIDI device to give the script a place to run
 
 
 after enabling the MIDI Device, you have to download and assign the script a spot in FL Studio
-1. download [the latest release](https://github.com/scotdotwtf/fl-cute/archive/refs/tags/latest.zip) and drag it into your Fl Studio MIDI Scripts folder
+1. download [the latest release](https://github.com/scotdotwtf/fl-cute/releases/download/latest/Cute.zip) and drag it into your Fl Studio MIDI Scripts folder
 - `Documents/Image-Line/FL Studio/Settings/Hardware/`
 2. open FL Studio, click on Options in the menu panel, and go to "MIDI settings"
 3. in the "MIDI options" window, click on IAC driver in the input section (lower half)
@@ -37,7 +37,7 @@ cute has a few commands you can run to change things on the fly by opening the S
 
 
 # updating
-1. download the latest `cute_heart.py` file (in the Cute folder)
+1. [download](https://github.com/scotdotwtf/fl-cute/releases/download/latest/Cute.zip) the latest `cute_heart.py` file (in the Cute folder)
 2. drag it into your Cute folder and replace the file if prompted
 - `Documents/Image-Line/FL Studio/Settings/Hardware/Cute/`
 
