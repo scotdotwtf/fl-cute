@@ -18,6 +18,8 @@ GRADIENTS = [                    # lists of 2+ hex colors, add as many as you li
     ["#fcb0f3", "#3d05dd"],
     ["#83f5e5", "#e761bd"],
     ["#fca3f5", "#ff41cf", "#6b1955"],
+    ["#DC4AFF", "#4AE4FF"]
+
 ]
 GRADIENT = "RANDOM"              # "RANDOM" or a number ("1" = the first one above)
 GRADIENT_MODE = "MIRRORED"       # "MIRRORED" = fade there and back, "CYCLE" = flow into the next gradient
